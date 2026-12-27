@@ -1,12 +1,12 @@
 # Search Engine in C
 
-A document search engine implemented in C as a collaborative project for the Data Structures and Algorithms II course at Universitat Pompeu Fabra (UPF), 2025.
+A document search engine implemented in C as a collaborative project for the Data Structures and Algorithms II course.
 
 The project combines document parsing, directed graphs, hash maps, inverted indexes, query processing and relevance ranking. Its performance is analyzed on four Wikipedia-derived datasets of different sizes.
 
 ## Academic context and authorship
 
-Developed as a group project (Group 67). This repository preserves the original coursework, including student-developed code and the course-provided template, tests, datasets and reference materials. The original course requirement is to keep the repository private; do not make the coursework public or redistribute it without appropriate authorization.
+Developed as a group project. This repository preserves the coursework, including developed code and the course-provided sources, tests, datasets and reference materials.
 
 ## Project features
 
